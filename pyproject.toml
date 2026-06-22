@@ -1,0 +1,29 @@
+[project]
+name = "multi-model-mcp"
+version = "0.1.0"
+description = "MCP server for sub-agent style reasoning across multiple LLM providers"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0",
+    "litellm>=1.50.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+]
+
+[project.scripts]
+multi-model-mcp = "multi_model_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/multi_model_mcp"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]

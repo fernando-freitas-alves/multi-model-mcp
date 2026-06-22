@@ -1,0 +1,51 @@
+defaults:
+  timeout: 60
+  max_retries: 2
+  temperature: 0.7
+  max_tokens: 4096
+
+models:
+  gpt:
+    litellm_model: gpt-4.1
+    description: "OpenAI GPT-4.1"
+    api_key_env: OPENAI_API_KEY
+
+  gpt-mini:
+    litellm_model: gpt-4.1-mini
+    description: "OpenAI GPT-4.1 Mini — fast, cheap"
+    api_key_env: OPENAI_API_KEY
+
+  claude:
+    litellm_model: claude-sonnet-4-5
+    description: "Anthropic Claude Sonnet 4.5"
+    api_key_env: ANTHROPIC_API_KEY
+
+  claude-haiku:
+    litellm_model: claude-haiku-4-5-20251001
+    description: "Anthropic Claude Haiku 4.5 — fast critic"
+    api_key_env: ANTHROPIC_API_KEY
+
+  gemini:
+    litellm_model: gemini/gemini-2.5-pro
+    description: "Google Gemini 2.5 Pro"
+    api_key_env: GEMINI_API_KEY
+
+  gemini-flash:
+    litellm_model: gemini/gemini-2.5-flash
+    description: "Google Gemini 2.5 Flash — fast"
+    api_key_env: GEMINI_API_KEY
+
+  groq:
+    litellm_model: groq/llama-3.3-70b-versatile
+    description: "Llama 3.3 70B on Groq — very fast"
+    api_key_env: GROQ_API_KEY
+
+  local:
+    litellm_model: ollama/qwen3:latest
+    description: "Local Ollama model"
+    api_base: http://localhost:11434
+
+  openrouter-claude:
+    litellm_model: openrouter/anthropic/claude-sonnet-4-5
+    description: "Claude via OpenRouter"
+    api_key_env: OPENROUTER_API_KEY
